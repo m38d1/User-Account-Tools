@@ -7,8 +7,10 @@ Create and manage a hidden (built-in) Administrator account in Windows.
 ## ⚠️ Read this first
 
 This repository **does not distribute a script any more**. The original
-`useraccounttools.bat` was uploaded in May 2021 and deleted the same day, but it
-is still reachable through commit history — and it should not be run:
+`useraccounttools.bat` was uploaded in May 2021 and deleted the same day; on
+2026-12-25 the git history was rewritten, so the script and its hardcoded
+password are no longer reachable through this repository. It should still not
+be run:
 
 - It hardcoded a **default password** for the built-in Administrator account.
   A published default password is not a password; anyone who finds this repo
